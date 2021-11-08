@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>COVID-19 Tracker</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js" defer></script>
+    <script src="app.js" defer></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>COVID-19 Live Dashboard</h1>
+            <input type="text" id="search" placeholder="Search country...">
+        </header>
+        <div id="loader" class="spinner"></div>
+        <div id="error-banner" class="hidden">Failed to fetch data. Please try again.</div>
+        <main>
+            <section class="stats-grid">
+                <div class="card active-cases">
+                    <h3>Active Cases</h3>
+                    <p id="active-count">-</p>
+                </div>
+                <div class="card recoveries">
+                    <h3>Recovered</h3>
+                    <p id="recovered-count">-</p>
+                </div>
+                <div class="card deaths">
+                    <h3>Deaths</h3>
+                    <p id="deaths-count">-</p>
+                </div>
+            </section>
+            <section class="chart-section">
+                <canvas id="historyChart"></canvas>
+            </section>
+        </main>
+    </div>
+</body>
+</html>
