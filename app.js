@@ -16,3 +16,9 @@ async function fetchGlobalData() {
         hideLoader();
     }
 }
+function updateUI(data) {
+    document.getElementById('active-count').textContent = data.active.toLocaleString();
+    document.getElementById('recovered-count').textContent = data.recovered.toLocaleString();
+    document.getElementById('deaths-count').textContent = data.deaths.toLocaleString();
+}
+fetchGlobalData();
