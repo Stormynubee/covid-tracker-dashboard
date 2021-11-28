@@ -22,3 +22,22 @@ function updateUI(data) {
     document.getElementById('deaths-count').textContent = data.deaths.toLocaleString();
 }
 fetchGlobalData();
+const searchInput = document.getElementById('search');
+searchInput.addEventListener('keypress', async (e) => {
+    if (e.key === 'Enter') {
+        const query = searchInput.value.trim();
+        if (query) {
+            showLoader();
+            try {
+                const res = await fetch(`${API_URL}/countries/${query}`);
+                if (!res.ok) throw new Error('Country not found');
+                const data = await res.json();
+                updateUI(data);
+            } catch (err) {
+                showError();
+            } finally {
+                hideLoader();
+            }
+        }
+    }
+});

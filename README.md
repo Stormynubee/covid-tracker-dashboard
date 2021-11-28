@@ -8,4 +8,4 @@ A modern web dashboard to monitor COVID-19 stats worldwide. Built during late 20
 - Search stats by country
 - Vaccine availability search
 
-*Current version: 1.0.10*
+*Current version: 1.0.11*
