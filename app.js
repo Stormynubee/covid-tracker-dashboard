@@ -41,3 +41,7 @@ searchInput.addEventListener('keypress', async (e) => {
         }
     }
 });
+function showLoader() { loader.classList.remove('hidden'); }
+function hideLoader() { loader.classList.add('hidden'); }
+function showError() { errorBanner.classList.remove('hidden'); }
+function hideError() { errorBanner.classList.add('hidden'); }
